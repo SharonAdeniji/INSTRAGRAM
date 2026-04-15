@@ -1,0 +1,107 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.main-box{
+    height: 600px;
+    width: 520px;
+    background-color: #ffffff;
+    border: 1px solid rgb(157, 152, 152);
+    padding-left: 100px;
+    padding-right: 100px;
+    margin: auto;
+    margin-top: 20px;
+}
+.instagram{
+    width: 70%;
+    margin: 30px;
+}
+.inputs{
+    display: block;
+}
+.input{
+      height: 60px;
+      width: 320px;
+      border-radius: 5px;
+      background-color: rgb(234, 229, 229);
+      padding-left: 10px ;
+      margin-bottom: 30px;
+      font-size: 16px;
+}
+.login{
+    height: 40px;
+    width: 320px;
+    background-color: rgb(20, 138, 185);
+    color: #ffffff;
+    border-radius: 5px;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+.or{
+    display: grid;
+    grid-template-columns: 4fr 1fr 4fr;
+    border: none;
+    margin-bottom: 40px;
+}
+.p-face{
+    margin-bottom: 40px;
+    margin-left: 40px;
+}
+.facebook{
+    width: 30px;
+}
+.facebook-a{
+    color: #385185;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+.forgot{
+    text-decoration: none;
+    align-items: center;
+    margin-left: 80px;
+}
+
+.second-box{
+    height: 50px;
+    width: 520px;
+    background-color: #ffffff;
+    border: 1px solid rgb(157, 152, 152);
+   padding-left: 150px;
+   padding-top: 10px;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    font-size: 20px;
+}
+.sign-up{
+    text-decoration: none;
+    color: rgb(7, 56, 75);
+    font-weight: bold;
+}
+.last{
+    margin-left: 900px;
+    margin-bottom: 300px;
+}
+.get-app{
+    font-size: 20px;
+    padding-left: 100px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.png{
+    display: flex ;
+    gap: 30px;
+}
+.png1{
+    width: 150px;
+}
+.png2{
+    width: 150px;
+    padding: 0px;
+}
